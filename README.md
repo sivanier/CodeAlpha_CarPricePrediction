@@ -362,7 +362,8 @@ Two regression models were compared, and the Random Forest Regressor performed b
 
 
 The trained model was saved and successfully used to predict the price of a new car.
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+---------------------------------------------------------------------------------------------------------------------------
 
 👩‍💻 Author
 
@@ -374,5 +375,5 @@ Sivani E R
 
 Computer Science Engineering Student
 
-Sahrdaya College of Engineering \& Technology
+Sahrdaya College of Engineering & Technology
 
